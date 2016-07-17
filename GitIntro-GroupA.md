@@ -27,7 +27,7 @@ Danach sollte der Befehl `git remote` die beiden korrekten Remotes anzeigen und 
 
 ## 6. Test Pull Request erstellen
 Zuletzt testen wir mal den Standard-Workflow für die nächsten Wochen. Dazu sollt ihr Folgendes tun:
-- Für Rust Gruppe: Wechselt in den `dev` branch (dort oder in einem feature-branch werdet ihr hauptsächlich arbeiten -- kommt aber auch auf eure Gruppe an). Falls der dev branch nicht existiert, erstellt ihn mit `git branch dev --tracking`. Alle anderen: Bleibt auf Master (= tut nix)!
+- Ihr solltet euch auf dem master Branch befinden
 - Legt dort eine Datei an, die nach eurem Nachnamen benannt ist
 - Fügt diese Datei hinzu
 - Erstellt einen Commit
