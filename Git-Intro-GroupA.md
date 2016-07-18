@@ -33,7 +33,7 @@ Zuletzt testen wir mal den Standard-Workflow für die nächsten Wochen. Dazu sol
 - Erstellt einen Commit
 - Push't diesen commit auf euren privaten Fork
 - Erstellt auf Github einen Pull Request (PR):
-  - Von eurem branch `dev` ...
+  - Von eurem branch `master` ...
   - ... zu dem originalen branch `git-tutorial`
 - Bearbeitet die von euch erstellte Datei und schreibt "hallo" hinein
 - Fügt die Datei wieder hinzu und commit'et 
@@ -42,7 +42,7 @@ Zuletzt testen wir mal den Standard-Workflow für die nächsten Wochen. Dazu sol
 - Wartet darauf (oder sagt einem Tutor Bescheid), bis euer PR gemerged wurde
 - Sobald ein paar andere PR's schon gemerged wurden, holt euch die Änderungen (die Dateien der anderen Studenten) von dem originalen Repository (`upstream`)
 
-Danach sollte der lokale dev bzw master Branch wieder zurückgesetzt werden, sodass die ganzen Namens-Dateien nicht darin sind. Dazu führt aus:
+Danach sollte der lokale master Branch wieder zurückgesetzt werden, sodass die ganzen Namens-Dateien nicht darin sind. Dazu führt aus:
 ```
-git reset --hard upstream/dev        # bzw. upstream/master
+git reset --hard upstream/master
 ```
