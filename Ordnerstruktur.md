@@ -1,10 +1,10 @@
 Vorläufige Ordnerstruktur
 
-    > build
+> build
     > js
-    three.min.js
-    game.js // Spielmechanik?
-     > lib
+     three.min.js
+     game.js // Spielmechanik?
+    > lib
        > fire
          fireExtension.js
          deployFire.js
