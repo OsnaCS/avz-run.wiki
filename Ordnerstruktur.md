@@ -1,7 +1,7 @@
 Vorläufige Ordnerstruktur
 
-...> build
-...> js
+... > build
+... > js
     three.min.js
     game.js // Spielmechanik?
      > lib
