@@ -1,3 +1,5 @@
+**Wenn ihr Fragen habt, schreibt mir jederzeit per Mail, per Telegram, oder fragt mich einfach**
+
 Bitte meldet euch bei [gitbook](https://www.gitbook.com/) mit eurem Github Account an.
 Wenn ihr euch angemeldet habt, kann ich euch bei gitbook hinzufügen, sodass ihr das Dokument bearbeiten könnt.
 
